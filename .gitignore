@@ -1,0 +1,47 @@
+# ========= General =========
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ========= Logs =========
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ========= Node / NPM =========
+node_modules/
+**/node_modules/
+
+# ========= Environment / secrets =========
+.env
+.env.*
+!.env.example
+
+# ========= Build outputs =========
+dist/
+build/
+**/dist/
+**/build/
+
+# ========= CRA / React =========
+frontend/.pnp/
+frontend/.pnp.js
+frontend/coverage/
+frontend/.eslintcache
+
+# CRA cache
+frontend/node_modules/.cache/
+
+# ========= TypeScript (if ever used) =========
+*.tsbuildinfo
+
+# ========= IDEs =========
+.vscode/
+.idea/
+
+# ========= Windows =========
+*.lnk
+
+# ========= Misc =========
+*.log
